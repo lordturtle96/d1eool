@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "d1eool",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "6513a477-3f43-4a35-966c-f891fa859f19",
+			"database_name": "my-binding"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
